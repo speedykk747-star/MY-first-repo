@@ -1,0 +1,12 @@
+name: GitHub Actions Demo
+on: [push]
+
+jobs:
+  Check-Main-Process:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Run a Status Check
+        run: echo "The workflow is running successfully!"
